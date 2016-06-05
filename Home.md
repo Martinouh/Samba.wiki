@@ -70,3 +70,19 @@ Similaire à **[homes]**, si un client essaye de se connecter à un partage qui 
 `printable = yes # Important de mettre oui pour que Samba sache qu'il y a des partage de printers`
 
 `min print space = 2000 # espace disque devant être disponible sur le disque contenant le dossier, ça aide à limiter l'espace que prennent les impressions, ce qui peut surcharger le server.`
+
+### Maintenance : 
+
+Arrêter le container : 
+
+> docker stop samba
+
+Fonctione avec le --name du container
+
+Supprimer le container arrêté : 
+
+> docker rm samba
+
+Accèder au container en mode console : 
+
+> docker exec -it samba bash 
