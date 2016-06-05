@@ -57,16 +57,16 @@ Similaire à **[homes]**, si un client essaye de se connecter à un partage qui 
 
 **Les paramètres : **
 
-`workgroup = WORGROUP #le nom de notre groupe de travail
+`workgroup = WORGROUP #le nom de notre groupe de travail`
 
- security  = user #Si le serveur accepte authentification via mot de passe, le client peut alors faire des montages                    sans devoir remettre son mot de passe 
+ `security  = user #Si le serveur accepte authentification via mot de passe, le client peut alors faire des montages                    sans devoir remettre son mot de passe`
 
-read only = yes #Seulement lecture dans les partage (option de base vu au-dessus)
+`read only = yes #Seulement lecture dans les partage (option de base vu au-dessus)`
 
-browsable = no #Choisir si le partage peut être vu depuis un 'net view' et dans la browse list
+`browsable = no #Choisir si le partage peut être vu depuis un 'net view' et dans la browse list`
 
-path = #chemin vers la fichier/dossier
+`path = #chemin vers la fichier/dossier`
 
-printable = yes # Important de mettre oui pour que Samba sache qu'il y a des partage de printers
+`printable = yes # Important de mettre oui pour que Samba sache qu'il y a des partage de printers`
 
-min print space = 2000 # espace disque devant être disponible sur le disque contenant le dossier, ça aide à limiter l'espace que prennent les impressions, ce qui peut surcharger le server.`
+`min print space = 2000 # espace disque devant être disponible sur le disque contenant le dossier, ça aide à limiter l'espace que prennent les impressions, ce qui peut surcharger le server.`
