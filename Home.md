@@ -55,7 +55,7 @@ La section **[printers]**
 
 Similaire à **[homes]**, si un client essaye de se connecter à un partage qui n'est pas dans smb.conf et que son nom ne peut être trouvé dans le fichier "password", Samba va regarder si il y a un un partage "printer". Samba fait ceci en allant lire le fichier dans (etc/printcap) pour voir si il y a un partage à ce nom qui y apparait. Si il y en a un ,Samba crée un partage avec le nom du "printer".
 
-**Les paramètres : **
+**Les paramètres :**
 
 `workgroup = WORGROUP #le nom de notre groupe de travail`
 
