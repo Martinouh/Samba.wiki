@@ -33,6 +33,7 @@ Samba est un logiciel d'interopérabilité qui permet à des ordinateurs Unix de
 
 `Nous devons faire les volumes après avoir lancé le container à fin de ne pas écraser les fichiers présent dans celui-ci`
 
+`Tout d'abord docker cp NomDuContainer:/path pathSurHote en suite faire le(s) volume(s) et lancer le container.`
 
 ###Fichier principal de la configuration Samba : 
 
@@ -72,6 +73,17 @@ Similaire à **[homes]**, si un client essaye de se connecter à un partage qui 
 `min print space = 2000 # espace disque devant être disponible sur le disque contenant le dossier, ça aide à limiter l'espace que prennent les impressions, ce qui peut surcharger le server.`
 
 ### Maintenance : 
+
+Ajouter un utilisateur : 
+
+Il faut d'abord ajouter un utilisateur Unix (dans le container)
+
+> adduser martinouh
+
+Ensuite sur samba avec son mot de passe 
+
+> smbpasswd -a martinouh
+
 
 Arrêter le container : 
 
